@@ -1,0 +1,10 @@
+[
+  { "id": 1, "firstName": "John", "lastName": "Doe", "mobile": "9876543210", "service": "Dental Cleaning", "amount": 200, "paidAmount": 100, "pendingAmount": 100, "status": "Pending" },
+  { "id": 2, "firstName": "Jane", "lastName": "Smith", "mobile": "9123456780", "service": "Root Canal", "amount": 500, "paidAmount": 500, "pendingAmount": 0, "status": "Paid" },
+  { "id": 3, "firstName": "Alice", "lastName": "Brown", "mobile": "9087654321", "service": "Teeth Whitening", "amount": 300, "paidAmount": 150, "pendingAmount": 150, "status": "Pending" },
+  { "id": 4, "firstName": "Robert", "lastName": "Williams", "mobile": "9654321789", "service": "Braces Adjustment", "amount": 400, "paidAmount": 200, "pendingAmount": 200, "status": "In Progress" },
+  { "id": 5, "firstName": "Emily", "lastName": "Davis", "mobile": "9871234560", "service": "Wisdom Tooth Removal", "amount": 600, "paidAmount": 600, "pendingAmount": 0, "status": "Paid" },
+  { "id": 6, "firstName": "Michael", "lastName": "Clark", "mobile": "9998765432", "service": "Root Canal", "amount": 550, "paidAmount": 300, "pendingAmount": 250, "status": "Pending" },
+  { "id": 7, "firstName": "Sophia", "lastName": "Johnson", "mobile": "9876547890", "service": "Braces Adjustment", "amount": 700, "paidAmount": 700, "pendingAmount": 0, "status": "Paid" }
+]
+
